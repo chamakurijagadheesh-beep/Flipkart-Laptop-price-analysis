@@ -1,0 +1,10 @@
+beautifulsoup4
+requests
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+jupyter
